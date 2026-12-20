@@ -78,3 +78,12 @@ La app NUNCA sube nada sola: solo guarda cuando pulsas «Guardar». Al abrirla (
 - Si la nube tiene una versión más nueva que la tuya, te avisa antes de sobrescribir.
 - Estados del botón: Al día · Sin guardar · Hay nueva · Revisar.
 - Las reglas de Firestore siguen igual. Sube `index.html` y `sw.js` a GitHub.
+
+## Ajustar saldo real (nuevo)
+- «💰 Ajustar saldo real» abre una hoja con el saldo de la app, tu saldo real, la diferencia en vivo, fecha y nota opcional.
+- Registra un movimiento **sin categoría** (⚖️ «Ajuste de saldo real»): gasto si baja, ingreso si sube. Sale en «Últimos movimientos» y en la cuenta. El aviso trae **«Deshacer»**.
+- Por defecto los ajustes cambian el saldo de la cuenta pero **no cuentan** en gráficos, balance, comparativa ni objetivo de ahorro. Se cambia en «Más → Ajustes de saldo».
+- Si editas un ajuste y le pones categoría, pasa a ser un movimiento normal.
+- **Revisión mensual**: en «Más → Recordatorio» puedes activar un aviso el día 1 para cuadrar tus cuentas con el banco.
+- La copia JSON ahora incluye las fotos de tickets del dispositivo, y al importar puedes pulsar «Deshacer». El CSV tiene una columna «Ajuste».
+- Los ajustes hechos con la versión anterior no se pueden recuperar (solo cambiaban el saldo inicial). Sube `index.html` y `sw.js`; las reglas de Firestore siguen igual.
